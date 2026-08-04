@@ -1,9 +1,5 @@
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-dark.svg?v=2">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg?v=2">
-  <img alt="Fiorella Cisneros: AI Product Builder & UI Front-end Developer" width="100%" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg?v=2">
-</picture>
+<img alt="Fiorella Cisneros: AI Product Builder & UI Front-end Developer" width="100%" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg?v=3">
 </div>
 
 <div align="center">
