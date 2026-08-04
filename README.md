@@ -1,8 +1,10 @@
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg">
-  <img alt="Fiorella Cisneros: AI Product Builder & UI Front-end Developer" width="600" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg">
+  <img alt="Fiorella Cisneros: AI Product Builder & UI Front-end Developer" width="100%" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg">
 </picture>
+</div>
 
 Inmersa en el mundo tecnológico y en la exploración de la inteligencia artificial aplicada, con experiencia en el diseño y desarrollo de proyectos web, e-commerce, marketplace y ciberseguridad. Orientada al desarrollo de productos digitales e incorporando diversas tecnologías.
 
@@ -19,7 +21,7 @@ Inmersa en el mundo tecnológico y en la exploración de la inteligencia artific
 
 **No-code**
 
-- **[forHuman Studio](https://webflow.com/@forhuman-studio)**, co-fundadora. Agencia de desarrollo web productizada especializada en Webflow, con brazo educativo propio.
+- **[forHuman Studio](https://webflow.com/@forhuman-studio)**, co-fundadora. Agencia de desarrollo web productizada especializada en Webflow, con brazo educativo propio.<br/>
   Tech stack · `Webflow` `Finsweet Attributes` `JavaScript` `GSAP` `Memberstack`.
 
 - **[Superhuman School](https://superhuman-school.webflow.io/)**, co-fundadora. Enseño Webflow y herramientas de IA en español a diseñadores, devs y emprendedores en LatAm.
@@ -33,25 +35,25 @@ Inmersa en el mundo tecnológico y en la exploración de la inteligencia artific
 
 ### 02 · Proyectos destacados
 
-- **[Indurama](https://indurama.com.pe)**. Migración completa WordPress → Webflow para marca retail. 16+ colecciones CMS de producto, listados con filtros Finsweet v2, comparador de productos custom en JS, buscador global, migración de DNS.
+- **[Indurama](https://indurama.com.pe)**. Migración completa WordPress → Webflow para marca retail. 16+ colecciones CMS de producto, listados con filtros Finsweet v2, comparador de productos custom en JS, buscador global, migración de DNS.<br/>
   Tech stack · `Webflow` `Finsweet CMS Filter v2` `JavaScript` `cPanel/DNS`.
 
-- **[Draftea](https://webflow.com/made-in-webflow/website/draftea)**. Plataforma de juegos deportivos donde los usuarios apuestan en props de atletas de las principales ligas.
+- **[Draftea](https://webflow.com/made-in-webflow/website/draftea)**. Plataforma de juegos deportivos donde los usuarios apuestan en props de atletas de las principales ligas.<br/>
   Tech stack · `Webflow` `CMS`.
 
-- **[Makers150](https://webflow.com/made-in-webflow/website/makers150-v2)**. Rediseño completo con ilustraciones custom, gestión dinámica de servicios vía CMS y animaciones GSAP.
+- **[Makers150](https://webflow.com/made-in-webflow/website/makers150-v2)**. Rediseño completo con ilustraciones custom, gestión dinámica de servicios vía CMS y animaciones GSAP.<br/>
   Tech stack · `Webflow` `CMS` `GSAP`.
 
-- **[Landa Club](https://webflow.com/made-in-webflow/website/landaclub)**. De sitio estático a experiencia interactiva, con identidad visual elegante y micro-animaciones.
+- **[Landa Club](https://webflow.com/made-in-webflow/website/landaclub)**. De sitio estático a experiencia interactiva, con identidad visual elegante y micro-animaciones.<br/>
   Tech stack · `Webflow` `Micro-interacciones`.
 
-- **[Adcities](https://webflow.com/made-in-webflow/website/adcities-v2)**. Rediseño completo con animaciones GSAP avanzadas, enfocado en destacar contenido de podcast y blog.
+- **[Adcities](https://webflow.com/made-in-webflow/website/adcities-v2)**. Rediseño completo con animaciones GSAP avanzadas, enfocado en destacar contenido de podcast y blog.<br/>
   Tech stack · `Webflow` `GSAP`.
 
-- **[Beaujolais](https://webflow.com/made-in-webflow/website/beaujolais)**. Parallax con GSAP, carruseles Swiper, categorización de eventos, gating de contenido con Memberstack.
+- **[Beaujolais](https://webflow.com/made-in-webflow/website/beaujolais)**. Parallax con GSAP, carruseles Swiper, categorización de eventos, gating de contenido con Memberstack.<br/>
   Tech stack · `Webflow` `GSAP` `Swiper` `Memberstack`.
 
-- **Tutoría**. Producto construido en hackathon con **[AIdea Education](https://www.linkedin.com/company/aidea-education)**.
+- **Tutoría**. Producto construido en hackathon con **[AIdea Education](https://www.linkedin.com/company/aidea-education)**.<br/>
   Tech stack · `Hackathon`.
 
 ---
