@@ -2,6 +2,8 @@
 <img alt="Fiorella Cisneros: AI Product Builder & UI Front-end Developer" width="100%" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg?v=3">
 </div>
 
+<br/>
+
 <div align="center">
 
 Inmersa en el mundo tecnológico y en la exploración de la inteligencia artificial aplicada, con experiencia en el diseño y desarrollo de proyectos web, e-commerce, marketplace y ciberseguridad. Orientada al desarrollo de productos digitales e incorporando diversas tecnologías.
