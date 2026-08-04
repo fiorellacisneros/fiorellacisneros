@@ -1,0 +1,6 @@
+<svg width="1200" height="180" viewBox="0 0 1200 180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="180" fill="#0d1117"/>
+  <text x="60" y="90" font-family="'Helvetica Neue', Arial, sans-serif" font-size="42" font-weight="700" fill="#f0f6fc">Fiorella Cisneros</text>
+  <text x="60" y="128" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#8b949e" letter-spacing="0.5">Builder &amp; UI/Front-end Developer · Webflow Expert · Educadora</text>
+  <line x1="60" y1="146" x2="1140" y2="146" stroke="#21262d" stroke-width="1"/>
+</svg>
