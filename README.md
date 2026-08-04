@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:FF6584&height=200&section=header&text=Fiorella%20Cisneros&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Webflow%20Expert%20%C2%B7%20Product%20Designer%20%C2%B7%20Educadora&descAlignY=58&descSize=18" alt="banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:FF6584&height=200&section=header&text=Fiorella%20Cisneros&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20%26%20UI%20Front-end%20Developer%20%C2%B7%20Webflow%20Expert%20%C2%B7%20Educadora&descAlignY=58&descSize=18" alt="banner" width="100%" />
 
 <br/>
 
-Co-fundadora de **forHuman Studio** & **Superhuman School** · Global Lead de Webflow Perú
+Co-fundadora de **forHuman Studio** & **Superhuman School**
 Construyo en Webflow (CMS complejo, Finsweet, integraciones) y en código — React, Angular, Java, Kotlin — cuando el proyecto lo pide.
 
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-fiorellacisneros.super.site-6C63FF?style=for-the-badge&logo=notion&logoColor=white)](https://fiorellacisneros.super.site/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fiorella-cisneros/)
-[![Email](https://img.shields.io/badge/Email-Escríbeme-FF6584?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mfcisnerosr@gmail.com)
 
 </div>
 
@@ -19,9 +17,8 @@ Construyo en Webflow (CMS complejo, Finsweet, integraciones) y en código — Re
 
 <div align="center">
 
-![Webflow Craft Award](https://img.shields.io/badge/Webflow%20Craft%20Award%202026-Finalista%20%E2%80%94%20Educator%20of%20the%20Year-FFD700?style=flat-square)
-![Webflow Peru](https://img.shields.io/badge/Global%20Lead-Webflow%20Per%C3%BA-4353FF?style=flat-square)
-![Replit](https://img.shields.io/badge/Replit-Ambassador-F26207?style=flat-square)
+[![Webflow Awards 2026](https://img.shields.io/badge/Webflow%20Awards%202026-Finalista-FFD700?style=flat-square)](https://webflow.com/webflowconf/awards)
+[![Webflow Awards 2024](https://img.shields.io/badge/Webflow%20Awards%202024-Recipient-FFD700?style=flat-square)](https://webflow.com/webflowconf/2024/webflow-awards-recipient/fiorella-cisneros)
 
 </div>
 
@@ -73,12 +70,8 @@ App → **[app.forhuman.studio](https://app.forhuman.studio/)** · Cohortes trim
 
 ## 🏆 Reconocimiento
 
-- 🏅 **Webflow Craft Award 2026** — Educator of the Year, Finalista
-- 🏅 **Webflow Community Educator '24**
-- 🌎 **Global Lead**, capítulo Webflow Perú
-- ⚡ **Replit Ambassador**
-- 🎤 Speaker · **Vibe Code Fest** (UTEC, 2026) — workflow Figma-to-Webflow MCP
-- 📝 Propuesta enviada · **CADi 2026** (bajo la marca Webflow Camp)
+- 🏅 **[Webflow Awards 2026](https://webflow.com/webflowconf/awards)** — Finalista
+- 🏅 **[Webflow Awards 2024](https://webflow.com/webflowconf/2024/webflow-awards-recipient/fiorella-cisneros)** — Recipient
 
 <br/>
 
