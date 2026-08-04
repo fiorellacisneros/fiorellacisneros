@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg">
-  <img alt="Fiorella Cisneros: Builder, UI/Front-end Developer, Webflow Expert" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg">
+  <img alt="Fiorella Cisneros: AI Product Builder & UI Front-end Developer" width="600" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg">
 </picture>
 
 +9 años diseñando y desarrollando productos web, e-commerce y marketplace. Construyo en código (JavaScript, TypeScript, React, VTEX, Kotlin) y en Webflow (CMS complejo, Finsweet, integraciones) — según lo que el proyecto pida.
