@@ -6,6 +6,8 @@
 </picture>
 </div>
 
+<div align="center">
+
 Inmersa en el mundo tecnológico y en la exploración de la inteligencia artificial aplicada, con experiencia en el diseño y desarrollo de proyectos web, e-commerce, marketplace y ciberseguridad. Orientada al desarrollo de productos digitales e incorporando diversas tecnologías.
 
 ![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white)
@@ -14,6 +16,8 @@ Inmersa en el mundo tecnológico y en la exploración de la inteligencia artific
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+</div>
 
 ---
 
