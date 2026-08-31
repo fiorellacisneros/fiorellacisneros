@@ -56,4 +56,4 @@ Inmersa en el mundo tecnológico y en la exploración de la inteligencia artific
 
 ---
 
-<sub>Lima, Perú · 2026 · Mantenido en <a href="https://github.com/fiorellacisneros/fiorellacisneros">fiorellacisneros/fiorellacisneros</a></sub>
+<sub>Lima, Perú · 2026</sub>
