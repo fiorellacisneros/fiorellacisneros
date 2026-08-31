@@ -1,21 +1,10 @@
-<div align="center">
-<img alt="Fiorella Cisneros: AI Product Builder & UI Front-end Developer" width="100%" src="https://raw.githubusercontent.com/fiorellacisneros/fiorellacisneros/main/banner-light.svg?v=3">
-</div>
+# Fiorella Cisneros
 
-<br/>
-
-<div align="center">
+AI Product Builder & UI Front-end Developer
 
 Inmersa en el mundo tecnológico y en la exploración de la inteligencia artificial aplicada, con experiencia en el diseño y desarrollo de proyectos web, e-commerce, marketplace y ciberseguridad. Orientada al desarrollo de productos digitales e incorporando diversas tecnologías.
 
-![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=for-the-badge&logo=webflow&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-</div>
+`Webflow` `Figma` `React` `Supabase` `JavaScript` `TypeScript`
 
 ---
 
