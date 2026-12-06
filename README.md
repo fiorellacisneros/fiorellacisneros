@@ -54,9 +54,6 @@ Inmersa en el mundo tecnológico y en la exploración de la inteligencia artific
 - **[Beaujolais](https://webflow.com/made-in-webflow/website/beaujolais)**. Parallax con GSAP, carruseles Swiper, categorización de eventos, gating de contenido con Memberstack.<br/>
   Tech stack · `Webflow` `GSAP` `Swiper` `Memberstack`.
 
-- **Tutoría**. Producto construido en hackathon con **[AIdea Education](https://www.linkedin.com/company/aidea-education)**.<br/>
-  Tech stack · `Hackathon`.
-
 ---
 
 ### 03 · Reconocimiento
