@@ -4,11 +4,19 @@ AI Product Builder & UI Front-end Developer
 
 Inmersa en el mundo tecnológico y en la exploración de la inteligencia artificial aplicada, con experiencia en el diseño y desarrollo de proyectos web, e-commerce, marketplace y ciberseguridad. Orientada al desarrollo de productos digitales e incorporando diversas tecnologías.
 
-`Webflow` `Figma` `React` `Supabase` `JavaScript` `TypeScript`
+`Webflow` `Figma` `React` `Supabase` `JavaScript` `TypeScript` `Next.js` `Claude Code` `MCP`
 
 ---
 
 ### 01 · Lo que construyo
+
+**IA y open source**
+
+- **[flowmcp](https://github.com/fiorellacisneros/flowmcp)**. CLI para conectar las cuentas Webflow de cada cliente a tu agente de IA, sin que los tokens pasen por la conversación.
+- **[cocoliso](https://github.com/fiorellacisneros/forhuman-agent)**. Agente en Slack que registra tareas, eventos, recordatorios y notas en el dashboard de forHuman.
+- **[forHuman Lab](https://forhuman-lab.vercel.app)**. Experimentos y herramientas, la mayoría pensados para ser open source.
+- **[Catflow Design](https://catflow-design.vercel.app)**. Design system de forHuman: colores, tipografías, componentes y animaciones para arrancar proyectos, con skills de Claude Code para crear webs y presentaciones.<br/>
+  Tech stack · `Next.js` `Tailwind` `Framer Motion` `GSAP` `Claude Code`.
 
 **No-code**
 
@@ -21,6 +29,8 @@ Inmersa en el mundo tecnológico y en la exploración de la inteligencia artific
 
 - **[app.forhuman.studio](https://app.forhuman.studio/)**. App del ecosistema forHuman.
 - **[Superhuman Camps](https://superhuman-camps.vercel.app/)**. Plataforma de las cohortes de Superhuman School.
+- **[Summer Camp](https://summercamp.forhuman.studio)**. Web del evento con reservas y pago online, ticket para compartir y correos automáticos.<br/>
+  Tech stack · `Next.js` `Tailwind` `Stripe` `Supabase` `Resend`.
 
 ---
 
